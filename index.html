@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plano Estratégico · Meta Ads · Paschoal Neves Advocacia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0a; --bg-elev:#141414; --bg-card:#161616;
+  --ink:#f4f1ea; --ink-mute:#a8a39a; --ink-dim:#6b6760;
+  --rule:#242424;
+  --orange:#ff6b1a; --orange-soft:#ffa66d;
+  --green:#4ade80; --green-soft:#86efac;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Outfit',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.72;-webkit-font-smoothing:antialiased;}
+::selection{background:var(--orange);color:#0a0a0a;}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px;}
+
+.wrap{max-width:860px;margin:0 auto;padding-left:clamp(20px,5.2vw,44px);padding-right:clamp(20px,5.2vw,44px);}
+
+/* ── nav ── */
+.nav{border-bottom:1px solid var(--rule);position:sticky;top:0;background:rgba(10,10,10,.93);backdrop-filter:blur(12px);z-index:60;}
+.nav-in{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 0;font-family:var(--mono);font-size:clamp(9.5px,1.05vw,11px);letter-spacing:.13em;text-transform:uppercase;color:var(--ink-dim);}
+.nav-in b{color:var(--ink-mute);font-weight:500;}
+
+/* ── hero ── */
+.hero{padding-top:clamp(58px,9.5vw,116px);padding-bottom:clamp(42px,6.5vw,74px);}
+.kicker{font-family:var(--mono);font-size:clamp(9.5px,1.1vw,11px);letter-spacing:.2em;text-transform:uppercase;color:var(--orange);font-weight:500;margin-bottom:clamp(20px,3vw,30px);}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(33px,6.4vw,70px);line-height:1.03;letter-spacing:-.025em;margin-bottom:clamp(22px,3.2vw,34px);}
+.hero h1 em{font-style:italic;color:var(--orange-soft);}
+.hero-sub{font-family:var(--mono);font-size:clamp(10.5px,1.2vw,12.5px);letter-spacing:.1em;color:var(--ink-dim);text-transform:uppercase;line-height:2;}
+.hero-sub span{color:var(--ink-mute);}
+
+/* ── sections ── */
+section{border-top:1px solid var(--rule);padding-top:clamp(48px,7vw,88px);padding-bottom:clamp(48px,7vw,88px);}
+.sec-mark{display:flex;align-items:baseline;gap:12px;font-family:var(--mono);font-size:clamp(9.5px,1.1vw,11px);letter-spacing:.19em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:clamp(16px,2.2vw,22px);}
+.sec-mark b{color:var(--orange);font-weight:600;}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(27px,4.5vw,49px);line-height:1.11;letter-spacing:-.022em;margin-bottom:clamp(20px,2.8vw,28px);max-width:19ch;}
+h2.wide{max-width:24ch;}
+h2 em{font-style:italic;color:var(--orange-soft);}
+h3{font-family:var(--serif);font-weight:500;font-size:clamp(20px,2.5vw,27px);letter-spacing:-.012em;margin-top:clamp(34px,4.6vw,50px);margin-bottom:clamp(12px,1.5vw,16px);}
+h3:first-child{margin-top:0;}
+p{font-size:clamp(15px,1.52vw,17.5px);color:var(--ink-mute);max-width:64ch;margin-bottom:clamp(14px,1.7vw,19px);}
+p:last-child{margin-bottom:0;}
+p strong{color:var(--ink);font-weight:500;}
+p em{color:var(--orange-soft);font-style:italic;}
+.lead{font-size:clamp(16.5px,1.85vw,20.5px);color:var(--ink-mute);max-width:60ch;line-height:1.62;}
+
+/* ── stat strip ── */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:clamp(26px,3.6vw,38px) 0;}
+.stat{background:var(--bg-card);padding:clamp(17px,2.4vw,24px);}
+.stat .v{font-family:var(--serif);font-size:clamp(24px,3.3vw,37px);line-height:1;letter-spacing:-.028em;color:var(--ink);}
+.stat .v small{font-size:.46em;color:var(--ink-dim);letter-spacing:.02em;margin-right:2px;}
+.stat .k{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-dim);margin-top:11px;line-height:1.5;}
+.stat.hi{background:#191207;}
+.stat.hi .v{color:var(--orange);}
+
+/* ── signature: dot field ── */
+.leak{margin:clamp(30px,4.4vw,46px) 0;}
+.dotfield{display:grid;grid-template-columns:repeat(auto-fill,minmax(0,1fr));grid-auto-rows:1fr;gap:clamp(5px,.9vw,8px);}
+@supports(display:grid){.dotfield{grid-template-columns:repeat(19,1fr);}}
+.d{display:block;width:100%;aspect-ratio:1;border-radius:50%;background:#242424;opacity:0;animation:pop .5s ease forwards;}
+.d.conv{background:rgba(74,222,128,.42);}
+.d.won{background:var(--orange);box-shadow:0 0 11px rgba(255,107,26,.75);}
+@keyframes pop{to{opacity:1;}}
+.dotfield .d:nth-child(3n){animation-delay:.05s}
+.dotfield .d:nth-child(3n+1){animation-delay:.14s}
+.dotfield .d:nth-child(3n+2){animation-delay:.23s}
+.legend{display:flex;flex-wrap:wrap;gap:clamp(14px,2.4vw,28px);margin-top:clamp(18px,2.4vw,24px);font-family:var(--mono);font-size:clamp(9.5px,1.08vw,11px);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:1px;}
+.legend i.a{background:#242424;} .legend i.b{background:rgba(74,222,128,.42);} .legend i.c{background:var(--orange);}
+.legend-note{font-family:var(--mono);font-size:clamp(9.5px,1.08vw,11px);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);margin-top:12px;}
+
+/* ── callout ── */
+.note{background:var(--bg-card);border-left:2px solid var(--orange);border-radius:0 8px 8px 0;padding:clamp(18px,2.5vw,26px) clamp(18px,2.6vw,28px);margin:clamp(22px,3vw,32px) 0;}
+.note .lbl{font-family:var(--mono);font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--orange);font-weight:500;margin-bottom:11px;}
+.note p{color:var(--ink);font-size:clamp(14px,1.42vw,16px);}
+
+/* ── signature: decision block ── */
+.decision{position:relative;background:linear-gradient(180deg,rgba(74,222,128,.055),rgba(74,222,128,.015));border:1px solid rgba(74,222,128,.22);border-left:3px solid var(--green);border-radius:0 10px 10px 0;padding:clamp(22px,3vw,32px) clamp(20px,2.8vw,32px);margin:clamp(28px,3.8vw,42px) 0;}
+.decision .tag{display:flex;align-items:center;gap:9px;font-family:var(--mono);font-size:9.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--green);font-weight:600;margin-bottom:14px;}
+.decision .tag s{display:block;width:16px;height:1px;background:var(--green);opacity:.5;text-decoration:none;}
+.decision q{display:block;quotes:none;font-family:var(--serif);font-weight:400;font-size:clamp(18.5px,2.25vw,25px);line-height:1.32;letter-spacing:-.012em;color:var(--ink);margin-bottom:14px;}
+.decision .why{font-size:clamp(13.5px,1.38vw,15.5px);color:var(--ink-mute);max-width:58ch;margin:0;}
+.decision ul{list-style:none;margin:0 0 14px;}
+.decision ul li{font-family:var(--mono);font-size:clamp(12px,1.3vw,14px);color:var(--ink);padding-left:18px;position:relative;margin-bottom:8px;letter-spacing:.01em;}
+.decision ul li::before{content:'';position:absolute;left:0;top:11px;width:8px;height:1px;background:var(--green);}
+
+/* ── front cards ── */
+.front{background:var(--bg-card);border:1px solid var(--rule);border-radius:10px;padding:clamp(22px,3.1vw,34px);margin-bottom:clamp(18px,2.4vw,24px);}
+.front-top{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:6px;}
+.front-id{font-family:var(--mono);font-size:clamp(9.5px,1.1vw,11px);letter-spacing:.17em;text-transform:uppercase;color:var(--orange);font-weight:600;}
+.front-budget{font-family:var(--mono);font-size:clamp(11px,1.25vw,13px);color:var(--ink);letter-spacing:.04em;}
+.front h3{font-family:var(--serif);font-size:clamp(21px,2.6vw,29px);margin:0 0 14px;font-weight:500;}
+.front p{font-size:clamp(14.5px,1.45vw,16.5px);}
+.est{font-family:var(--mono);font-size:clamp(11px,1.22vw,13px);letter-spacing:.06em;color:var(--ink-mute);border-top:1px solid var(--rule);margin-top:20px;padding-top:16px;}
+.est b{color:var(--green-soft);font-weight:500;}
+.pubs{list-style:none;margin:0 0 4px;}
+.pubs li{font-size:clamp(14px,1.42vw,16px);color:var(--ink-mute);padding-left:22px;position:relative;margin-bottom:10px;max-width:60ch;}
+.pubs li::before{content:'';position:absolute;left:0;top:12px;width:10px;height:1px;background:var(--orange);}
+.pubs li strong{color:var(--ink);font-weight:500;}
+.inset{border-left:1px solid var(--rule);padding-left:clamp(16px,2.2vw,22px);margin:clamp(20px,2.6vw,28px) 0;}
+.inset p{font-size:clamp(13.5px,1.38vw,15.5px);color:var(--ink-dim);}
+.inset p strong{color:var(--ink-mute);}
+
+/* ── sub-heads inside cards ── */
+h4.sub{font-family:var(--mono);font-size:clamp(10px,1.13vw,11.5px);letter-spacing:.16em;text-transform:uppercase;color:var(--orange);font-weight:600;margin-top:clamp(26px,3.4vw,34px);margin-bottom:12px;}
+table.mini{margin:16px 0 18px;font-size:clamp(12.5px,1.32vw,14.5px);}
+table.mini td{padding:12px 16px 12px 0;vertical-align:top;}
+table.mini td:first-child{width:33%;font-family:var(--mono);font-size:clamp(11px,1.18vw,12.5px);letter-spacing:.03em;color:var(--green-soft);text-transform:none;}
+table.mini td:last-child{text-align:left;font-family:var(--sans);color:var(--ink-mute);white-space:normal;padding-right:0;}
+
+/* ── geography ── */
+h3.geo-h{font-family:var(--serif);font-size:clamp(22px,2.85vw,32px);max-width:20ch;letter-spacing:-.018em;}
+.geo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.2vw,22px);margin:clamp(24px,3.2vw,34px) 0;}
+.geo-block{background:var(--bg-card);border:1px solid var(--rule);border-top:2px solid var(--orange);border-radius:0 0 10px 10px;padding:clamp(20px,2.7vw,28px);}
+.geo-block:last-child{border-top-color:var(--green);}
+.geo-tag{font-family:var(--mono);font-size:9.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--orange);font-weight:600;margin-bottom:14px;}
+.geo-block:last-child .geo-tag{color:var(--green);}
+.geo-list{font-size:clamp(14px,1.45vw,16px);color:var(--ink);line-height:1.75;margin-bottom:14px;}
+.geo-why{font-size:clamp(13px,1.33vw,14.5px);color:var(--ink-dim);margin-bottom:0;}
+@media (max-width:700px){.geo{grid-template-columns:1fr;}}
+
+/* ── table ── */
+table{width:100%;border-collapse:collapse;margin:clamp(22px,3vw,32px) 0;font-size:clamp(13px,1.38vw,15.5px);}
+th{text-align:left;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim);font-weight:500;padding:0 14px 13px 0;border-bottom:1px solid var(--rule);}
+th:last-child,td:last-child{text-align:right;padding-right:0;}
+td{padding:15px 14px 15px 0;border-bottom:1px solid var(--rule);color:var(--ink-mute);vertical-align:top;line-height:1.55;}
+td:first-child{color:var(--ink);font-weight:400;}
+td:last-child{font-family:var(--mono);color:var(--orange);white-space:nowrap;}
+tr:last-child td{border-bottom:none;}
+
+/* ── footer ── */
+footer{border-top:1px solid var(--rule);padding-top:clamp(34px,4.6vw,52px);padding-bottom:clamp(46px,6vw,74px);}
+footer p{font-size:clamp(13.5px,1.4vw,15.5px);color:var(--ink-dim);max-width:62ch;}
+footer p strong{color:var(--ink-mute);}
+.sig{font-family:var(--mono);font-size:clamp(9.5px,1.08vw,11px);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);margin-top:clamp(28px,3.6vw,40px);line-height:2;}
+.sig b{color:var(--ink-mute);font-weight:500;}
+
+@media (max-width:700px){
+  @supports(display:grid){.dotfield{grid-template-columns:repeat(13,1fr);}}
+  h2{max-width:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  .d{opacity:1;}
+  html{scroll-behavior:auto;}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="wrap nav-in">
+  <b>Pongui · Marketing Jurídico</b>
+  <span>Plano Estratégico · Ago 2026</span>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="kicker">Paschoal Neves Advocacia</div>
+  <h1>Plano Estratégico <em>Meta&nbsp;Ads</em></h1>
+  <div class="hero-sub">
+    Verba de mídia <span>R$ 2.000 / mês</span><br>
+    Ciclo <span>3 meses</span> · Início <span>ago/2026</span>
+  </div>
+</div></header>
+
+<!-- 01 -->
+<section><div class="wrap">
+  <div class="sec-mark"><b>01</b><span>O ponto de partida</span></div>
+  <h2 class="wide">Período 14/jun–14/jul, braço de trânsito</h2>
+
+  <div class="stats">
+    <div class="stat"><div class="v">1.806</div><div class="k">Cliques na landing page</div></div>
+    <div class="stat"><div class="v">32</div><div class="k">Contratos fechados</div></div>
+    <div class="stat"><div class="v"><small>R$</small>8.198</div><div class="k">Investido</div></div>
+    <div class="stat hi"><div class="v"><small>R$</small>256</div><div class="k">Custo por contrato</div></div>
+  </div>
+
+  <p><strong>Seu comercial não é o problema.</strong> 32 contratos sobre 1.806 cliques é uma taxa que só aparece quando o atendimento é rápido e assertivo. Isso muda a natureza do projeto: eu não preciso consertar nada aqui, preciso alimentar o que já funciona sem estragar a economia que você construiu.</p>
+
+  <p><strong>O problema é a saída.</strong> Das 1.806 pessoas que entram na sua página todo mês, cerca de 1.400 saem sem deixar contato. Não são desconhecidos: pesquisaram por advogado de trânsito, clicaram no seu anúncio, leram sua página. Hoje elas somem — porque <strong>não existe pixel do Meta no seu site</strong>. Você investe aproximadamente R$ 98 mil por ano para atrair um público que usa uma vez e descarta.</p>
+
+  <div class="leak">
+    <div class="dotfield"><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d won"></i><i class="d dim"></i><i class="d conv"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d conv"></i><i class="d conv"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d conv"></i><i class="d conv"></i><i class="d won"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d won"></i><i class="d conv"></i><i class="d conv"></i><i class="d conv"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i><i class="d conv"></i><i class="d dim"></i><i class="d dim"></i><i class="d dim"></i></div>
+    <div class="legend">
+      <span><i class="a"></i>Saem e somem</span>
+      <span><i class="b"></i>Deixam contato</span>
+      <span><i class="c"></i>Viram contrato</span>
+    </div>
+    <div class="legend-note">Cada ponto = 10 pessoas que entraram na sua página em um mês</div>
+  </div>
+
+  <p>Esse é o dinheiro mais fácil do projeto, e ele independe da tese nova.</p>
+</div></section>
+
+<!-- 02 -->
+<section><div class="wrap">
+  <div class="sec-mark"><b>02</b><span>A decisão mais importante deste plano</span></div>
+  <h2>O Meta não sabe quanto ninguém deve.</h2>
+
+  <p>Você definiu que o cliente que vale a pena é o que tem <strong>dívida a partir de R$ 40 mil</strong>. Essa é a informação mais valiosa que você me deu, e ela determina tudo o que vem abaixo.</p>
+
+  <p>Aqui está o problema que ela cria: <strong>o Meta não sabe quanto ninguém deve.</strong> Não existe segmentação de "endividado acima de 40 mil". O algoritmo conhece idade, região, interesse, comportamento — não conhece saldo devedor.</p>
+
+  <p>Isso deixa duas opções.</p>
+
+  <p><strong>Opção 1 — filtrar na conversa.</strong> Anúncio genérico sobre dívida, clique barato, muito volume, e você peneira no WhatsApp. Traria algo como 100 conversas por mês para você encontrar 15 clientes no seu perfil. Some isso ao seu atendimento de trânsito, que já é 22 a 32 contratos por mês, e a operação trava.</p>
+
+  <p><strong>Opção 2 — filtrar no anúncio.</strong> O valor da dívida entra no texto. <em>"Se sua dívida com o banco passou de R$ 50 mil…"</em>. Quem deve R$ 4 mil no cartão lê isso e não clica. O clique fica mais caro — mas quem chega é quem interessa.</p>
+
+  <p><strong>A recomendação é a opção 2</strong>, e a diferença é grande:</p>
+
+  <p>Metade das conversas, mais clientes qualificados. O recurso mais caro do seu escritório não é a verba de mídia — é o seu tempo, porque quem fecha é você.</p>
+
+  <div class="decision">
+    <div class="tag"><s></s>Decisão 01 · Preciso da sua resposta</div>
+    <q>Dívida abaixo de R$ 40 mil dá para fechar e só não é o ideal, ou realmente não vale a pena? Qual é o valor mínimo de dívida a partir do qual o lead já se torna qualificado para você?</q>
+    <p class="why">Esse número vai entrar literalmente no texto dos anúncios. É a peça que faz a qualificação acontecer antes de o lead chegar em você, e eu preciso dele antes de subir qualquer criativo.</p>
+  </div>
+</div></section>
+
+<!-- 03 -->
+<section><div class="wrap">
+  <div class="sec-mark"><b>03</b><span>Duas frentes</span></div>
+  <h2>Papéis diferentes, dinheiros diferentes.</h2>
+
+  <div class="front">
+    <div class="front-top">
+      <div class="front-id">Frente A · Remarketing de Trânsito</div>
+      <div class="front-budget">R$ 500 / mês</div>
+    </div>
+    <h3>Retorno rápido</h3>
+    <p>Reativa quem já demonstrou interesse e não fechou.</p>
+    <p><strong>Público:</strong> visitantes da landing page, quem engajou com seu Instagram e Facebook nos últimos 12 meses, quem assistiu seus vídeos.</p>
+    <p><strong>Ângulo:</strong> dor específica e datada, nunca institucional. Não é "sou advogada de trânsito" — é <em>"sua CNH foi suspensa e você tem 30 dias para se defender"</em>, <em>"seu carro está no pátio e a diária está correndo"</em>. A pessoa vai achar que você adivinhou a situação dela. É exatamente esse o efeito.</p>
+    <div class="est"><b>Estimativa mês 1</b> · 25–45 conversas</div>
+  </div>
+
+  <div class="inset">
+    <p><strong>Sobre o ritmo:</strong> o pixel só coleta a partir da instalação. No primeiro mês essa frente roda apoiada nos públicos de engajamento do Instagram e Facebook, que o Meta guarda retroativamente. O remarketing de site ganha corpo no mês 2 e 3, conforme a base cresce. Comportamento esperado, não sinal de problema.</p>
+  </div>
+
+  <div class="decision">
+    <div class="tag"><s></s>Decisão 02 · Preciso da sua resposta</div>
+    <q>Você topa rodar o remarketing de trânsito para o público do Instagram e da landing page?</q>
+    <p class="why">É a frente de retorno mais rápido do plano, ela não depende da tese nova dar certo, e não interfere em nada do trabalho do seu gestor do Google.</p>
+  </div>
+
+  <div class="front">
+    <div class="front-top">
+      <div class="front-id">Frente B · Captação RCPC</div>
+      <div class="front-budget">R$ 1.500 / mês</div>
+    </div>
+    <h3>Construir a tese nova</h3>
+    <p>No mês 1 o objetivo não é volume — é mapear as objeções reais do cliente de revisional, que é justamente o que você me disse que precisa aprender.</p>
+    <p><strong>Três públicos, todos com o corte de R$ 40 mil no criativo:</strong></p>
+    <ul class="pubs">
+      <li><strong>Pessoa física</strong> — perfil de renda média que estourou cheque especial e rotativo</li>
+      <li><strong>Empresário / PJ</strong> — conta corrente empresarial, cheque especial PJ, antecipação de recebíveis</li>
+      <li><strong>Sua base de CRM</strong> — clientes já atendidos e leads que não fecharam</li>
+    </ul>
+    <p><strong>Sobre os dois primeiros:</strong> os benefícios que você quer comunicar — economia, tranquilidade, solução — soam mais como pessoa física. O corte de R$ 40 mil soa mais como empresa. Em vez de escolher no chute, rodamos os dois em paralelo com o mesmo criativo-base e <strong>decidimos na semana 3, com dado</strong>. Aí cortamos o perdedor e realocamos a verba inteira para o vencedor.</p>
+    <p><strong>Sobre a base de CRM:</strong> é a lista mais barata do projeto. Todo cliente seu tem conta corrente, e nenhum deles precisa ser convencido de que você é confiável — já contrataram você uma vez. O anúncio não vende a advogada, vende um serviço novo de alguém conhecido.</p>
+
+    <h4 class="sub">Idade: 35 a 62 anos</h4>
+    <p>Esse recorte não é chute. Para alguém acumular R$ 40 mil em conta corrente, o banco precisou ter concedido um limite alto antes — e limite alto só vem depois de anos de relacionamento bancário e score construído. Abaixo dos 30 anos, o cheque especial raramente passa de R$ 5 mil, então essa faixa simplesmente não consegue dever o valor que interessa para você.</p>
+    <p>Quem chega nos R$ 40 mil está no auge da atividade empresarial ou profissional: teve limite operacional entre R$ 20 mil e R$ 150 mil liberado quando estava bem, e hoje sofre retenção automática de faturamento ou salário. É o grupo com maior predisposição a contratar advogado — porque a dívida já está travando o caixa dele todo mês.</p>
+
+    <h4 class="sub">Os interesses que o Meta entende</h4>
+    <p>Como não dá para segmentar por saldo devedor, a gente usa sinais indiretos que identificam quem tem acesso a limite alto:</p>
+    <table class="mini">
+      <tbody>
+        <tr><td>Empreendedorismo e PMEs</td><td>Proprietários de pequenas empresas · Administradores de página · Gestão de negócios · Microempresa</td></tr>
+        <tr><td>Bancos tradicionais</td><td>Banco do Brasil · Itaú · Bradesco · Santander · Caixa</td></tr>
+        <tr><td>Finanças e contabilidade</td><td>Contabilidade · Fluxo de caixa · DRE · Planejamento financeiro · Imposto de Renda</td></tr>
+        <tr><td>Agronegócio</td><td>Agronomia · Pecuária · Agricultura · Gestão agrícola</td></tr>
+      </tbody>
+    </table>
+    <p>Os dois primeiros grupos existem porque o passivo alto em conta corrente nasce quase sempre na fronteira entre a pessoa física e o caixa da empresa: o sócio usa a conta pessoal para socorrer o negócio, ou a conta PJ para cobrir um mês ruim. O agronegócio entra pelo mesmo mecanismo, com limite rotativo cobrindo o intervalo entre safra e entressafra.</p>
+
+    <div class="est"><b>Estimativa mês 1</b> · 30–45 conversas</div>
+  </div>
+
+  <h3 class="geo-h">Onde anunciar — e por que não é onde tem mais gente devendo</h3>
+
+  <p>Existe uma armadilha nesse nicho que derruba campanha de agência despreparada: <strong>o lugar onde mais gente está negativada não é o lugar onde está a dívida que te interessa.</strong></p>
+
+  <p>O brasileiro negativado médio deve cerca de R$ 6 mil, espalhados em quatro contratos — cartão de loja, conta de luz, crediário. Isso é endividamento de subsistência, e ele é mais denso justamente nas praças com maior percentual de negativados do país. Anunciar por percentual de inadimplência levaria a campanha direto para o público que nunca vai passar o seu corte de R$ 40 mil.</p>
+
+  <p>Dívida de R$ 40 mil em conta corrente tem outra origem: cheque especial usado por meses seguidos, conta garantida, capital de giro acoplado à conta operacional. Ela se concentra onde há <strong>densidade de pequena e média empresa e agronegócio</strong>, não onde há maior número de negativados.</p>
+
+  <p><strong>A gente começa na sua praça</strong>, pelo motivo que conversamos: menos objeção, você já é conhecida ali, e o custo de aprendizado é menor. Mas a partir do momento em que a campanha validar, a expansão não é aleatória — ela segue esta ordem.</p>
+
+  <div class="geo">
+    <div class="geo-block">
+      <div class="geo-tag">Primeira onda</div>
+      <p class="geo-list">São Paulo capital e ABC · Campinas · Ribeirão Preto · São José dos Campos · Rio de Janeiro · Belo Horizonte e Triângulo Mineiro · Brasília · Goiânia e Rio Verde · Cuiabá, Sorriso, Sinop e Rondonópolis · Campo Grande e Dourados</p>
+      <p class="geo-why">Maior densidade de CNPJ com conta operacional e maior volume absoluto de crédito rotativo concedido do país. É onde o ticket médio de dívida bancária é mais alto.</p>
+    </div>
+    <div class="geo-block">
+      <div class="geo-tag">Segunda onda</div>
+      <p class="geo-list">Curitiba, Maringá, Londrina e Cascavel · Porto Alegre e Caxias do Sul · Fortaleza · Recife e Petrolina · Salvador, Barreiras e Luís Eduardo Magalhães</p>
+      <p class="geo-why">Polos industriais, cooperativas e agronegócio irrigado. Percentual de inadimplência menor, mas devedor mais solvente — que é exatamente quem consegue pagar honorário.</p>
+    </div>
+  </div>
+
+  <p>Os três motores de dívida que a gente persegue são sempre os mesmos: <strong>PME de comércio e serviços</strong> que usou a conta para capital de giro, <strong>produtor rural</strong> com custeio no limite rotativo, e <strong>profissional liberal de alta renda</strong> que virou o cheque especial em custeio fixo.</p>
+
+  <div class="decision">
+    <div class="tag"><s></s>Decisão 03 · Preciso da sua resposta</div>
+    <q>Você topa rodar um segundo produto para a sua base de clientes atuais? Revisional de contrato de veículo, RENAJUD, vício oculto em veículo dentro da garantia, entre outros.</q>
+    <p class="why">Sua carteira de trânsito é a lista mais qualificada que existe para produto de veículo: são pessoas que você já atendeu, que já confiaram em você e que comprovadamente têm carro. É o público que exige menos verba para produzir conversa.</p>
+  </div>
+</div></section>
+
+<!-- 04 -->
+<section><div class="wrap">
+  <div class="sec-mark"><b>04</b><span>Estrutura de campanha</span></div>
+  <h2>Estrutura enxuta é decisão técnica, não economia.</h2>
+
+  <table>
+    <thead><tr><th>Campanha</th><th>Conjuntos</th><th>Verba/dia</th></tr></thead>
+    <tbody>
+      <tr><td>Trânsito · Remarketing</td><td>1 consolidado</td><td>R$ 16</td></tr>
+      <tr><td>RCPC · Captação</td><td>3 (PF · PJ · base CRM)</td><td>R$ 50</td></tr>
+    </tbody>
+  </table>
+
+  <p>Todas com destino WhatsApp, otimizando por conversas iniciadas.</p>
+
+  <p><strong>Estrutura enxuta é decisão técnica, não economia.</strong> Cada conjunto precisa de um volume mínimo de eventos por semana para o algoritmo sair da fase de aprendizado. Fatiar a verba em muitos conjuntos garante que nenhum chegue lá.</p>
+
+  <p><strong>Primeiros 14 dias sem mexer em orçamento.</strong> Custo alto no dia 5 é esperado. Cada alteração significativa reinicia o aprendizado e queima os dias já pagos. Quando for hora de ajustar, eu aviso e explico o porquê.</p>
+
+  <div class="decision">
+    <div class="tag"><s></s>Decisão 04 · Preciso da sua resposta</div>
+    <q>Você topa este orçamento de mídia?</q>
+    <ul>
+      <li>R$ 1.500 · captação do revisional</li>
+      <li>R$ 500 · remarketing de trânsito</li>
+      <li>R$ 500 · segundo produto de veículo</li>
+    </ul>
+    <p class="why">Isso acrescenta uma terceira frente ao que está desenhado acima e leva a verba de mídia para R$ 2.500 por mês, investidos direto na plataforma. Se a resposta da Decisão 03 for não, ficamos nos R$ 2.000 da tabela.</p>
+  </div>
+</div></section>
+
+<!-- 05 -->
+<section><div class="wrap">
+  <div class="sec-mark"><b>05</b><span>Criativo</span></div>
+  <h2>O vídeo é o único insumo que eu não consigo produzir sem você.</h2>
+
+  <p>No Meta, a segmentação faz cada vez menos diferença e o vídeo faz cada vez mais. O algoritmo encontra o público certo sozinho — desde que o vídeo diga com clareza para quem ele é. É por isso que o meu trabalho rende pouco se o material bruto não existir.</p>
+
+  <p><strong>Volume é o que decide a velocidade do projeto.</strong> Não existe forma de saber de antemão qual vídeo vai performar. Ninguém acerta isso no olho — nem eu. A gente descobre subindo vários e deixando o algoritmo escolher o vencedor. Quanto mais vídeo entra, mais cedo a gente acha o que funciona, e mais barato fica o seu lead. Poucos vídeos não deixam a campanha ruim: deixam a campanha lenta.</p>
+
+  <p><strong>O mínimo que eu preciso é cinco vídeos por semana.</strong> Acima disso é bem-vindo e acelera tudo. Abaixo disso, a campanha fica dependente de duas ou três peças, e a gente passa o mês inteiro sem saber se o problema é o público ou é o criativo.</p>
+
+  <p>Vertical, 30 a 45 segundos, celular, sem estúdio, legenda queimada. <strong>Quanto mais cara de orgânico, melhor performa</strong> — vídeo com cara de anúncio é ignorado, vídeo com cara de advogada falando com o cliente prende. A gente edita depois: corte, legenda, ritmo.</p>
+
+  <p>Você não vai receber um pedido genérico de "grava uns vídeos". Vai receber um documento com referências reais de anúncios rodando agora, minha leitura de cada um — qual o gancho, por que funciona, como adaptar para a sua voz. Você assiste e grava.</p>
+
+  <p><strong>Dia fixo de gravação, toda semana.</strong> Você me disse que se não tiver alguém que te empurre, não dá prosseguimento. Então isso virou compromisso da minha parte: curadoria enviada com 48h de antecedência e cobrança ativa se a data passar. Não é burocracia — em público de remarketing, que é pequeno e vê o anúncio muitas vezes, o criativo cansa em duas ou três semanas.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong>Observação técnica, sem juízo de valor:</strong> o pixel de conversão do Google também não está ativo no site. Não é escopo meu e não vou opinar sobre o trabalho de outro profissional, mas isso significa que as campanhas de busca otimizam com informação incompleta. Vale entrar na mesma conversa quando você pedir o pixel do Meta.</p>
+  <div class="sig">
+    <b>Daniel Padilha</b> · Pongui Marketing Jurídico<br>
+    Método Vórtex Jurídico · Agosto de 2026
+  </div>
+</div></footer>
+
+</body>
+</html>
